@@ -1,0 +1,15 @@
+{
+  "name": "S \u2764\ufe0f J Love Calendar",
+  "short_name": "S \u2764\ufe0f J",
+  "icons": [
+    {
+      "src": "S_heart_J_icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f8dafc",
+  "theme_color": "#f8dafc"
+}
